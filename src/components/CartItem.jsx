@@ -12,7 +12,7 @@ const CartItem = ({ item }) => {
   return (
     <div
       className="flex flex-col items-center sm:flex-row justify-between p-4 sm:p-6 mb-4 bg-gray-900
-  rounded-xl shadow-2xl border-gray-800 transition duration-300 hover:border-orange-600/50"
+  rounded-xl shadow-2xl border-gray-800 transition duration-300 hover:border-violet-600/50"
     >
       <div className="flex items-center space-x-4 w-full sm:w-auto">
         <img
@@ -25,7 +25,7 @@ const CartItem = ({ item }) => {
             {item.name}
           </h3>
 
-          <p className="text-lg text-orange-400 font-semibold">
+          <p className="text-lg text-violet-400 font-semibold">
             ₹{item.price.toFixed(2)}
           </p>
         </div>
@@ -54,7 +54,7 @@ const CartItem = ({ item }) => {
             +
           </button>
         </div>
-        <p className="font-extrabold text-orange-300 w-24 text-right hidden md:block">
+        <p className="font-extrabold text-violet-300 w-24 text-right hidden md:block">
           ₹{(item.price * item.quantity).toFixed(2)}
         </p>
         <button onClick={() => removeFromCart(item.id, true)}

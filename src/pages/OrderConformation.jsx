@@ -24,7 +24,7 @@ const OrderConfirmation = ({ deliveryDetails }) => {
 
           <Link
             to={"/"}
-            className="mt-10 px-4 py-4 bg-orange-600 text-white font-extrabold rounded-full shadow-lg shadow-orange-800/50 cursor-pointer hover:bg-orange-700 transition duration-300 flex items-center justify-center space-x-2 transform hover:ring-4 hover:ring-pink-600/50 uppercase tracking-wider"
+            className="mt-10 px-4 py-4 bg-violet-600 text-white font-extrabold rounded-full shadow-lg shadow-violet-800/50 cursor-pointer hover:bg-violet-700 transition duration-300 flex items-center justify-center space-x-2 transform hover:ring-4 hover:ring-violet-600/50 uppercase tracking-wider"
           >
 
             Continue Shopping

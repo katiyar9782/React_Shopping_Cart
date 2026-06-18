@@ -40,8 +40,8 @@ const Checkout = () => {
         </h2>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
           <div className="lg:col-span-2 p-8 bg-gray-900 rounded-2xl shadow-2xl border border-gray-800">
-            <h3 className="text-3xl font-bold text-orange-400 mb-6 flex items-center space-x-3 border-b border-gray-700 pb-4">
-              <MapPin className="w-7 h-7 text-orange-500" />
+            <h3 className="text-3xl font-bold text-violet-400 mb-6 flex items-center space-x-3 border-b border-gray-700 pb-4">
+              <MapPin className="w-7 h-7 text-violet-500" />
               <span>Shipping Information</span>
             </h3>
 
@@ -69,7 +69,7 @@ const Checkout = () => {
               <div className="pt-6">
                 <button
                   type="submit"
-                  className="w-full py-4 bg-orange-600 text-white font-extrabold text-xl rounded-full shadow-lg shadow-orange-800/50 cursor-pointer hover:bg-orange-700 transition duration-300 flex items-center justify-center space-x-2 transform hover:ring-4 hover:ring-pink-600/50 uppercase tracking-wider"
+                  className="w-full py-4 bg-violet-600 text-white font-extrabold text-xl rounded-full shadow-lg shadow-violet-800/50 cursor-pointer hover:bg-violet-700 transition duration-300 flex items-center justify-center space-x-2 transform hover:ring-4 hover:ring-violet-600/50 uppercase tracking-wider"
                 >
                   {/* <Zap className="w-6 h-6" /> */}
                   <span>₹ Pay and Confirm Order (₹{cartTotal.toFixed(2)})</span>
@@ -81,7 +81,7 @@ const Checkout = () => {
           {/* Order Summary in Checkout */}
           <div className="lg:col-span-1 p-8 bg-gray-900 rounded-2xl shadow-2xl border-1-4 sticky top-20 h-fit border border-gray-800">
             <h3 className="text-3xl font-bold text-white mb-5 border-b border-y-gray-700 pb-3 flex items-center space-x-2">
-              <Package className="w-6 h-6 text-orange-400" />
+              <Package className="w-6 h-6 text-violet-400" />
 
               <span>Summary</span>
             </h3>
@@ -92,7 +92,7 @@ const Checkout = () => {
                   className="flex justify-between text-base border-b border-gray-800 pb-2"
                 >
                   <span className="trucate text-gray-300">{item.name}</span>
-                  <span className="font-medium text-orange-300">
+                  <span className="font-medium text-violet-300">
                     ₹{(item.price * item.quantity).toFixed(2)}
                   </span>
                 </div>
@@ -113,7 +113,7 @@ const Checkout = () => {
                   <span className="text-2xl font-extrabold text-white">
                     Total Due:
                   </span>
-                  <span className="text-3xl font-extrabold text-orange-400">
+                  <span className="text-3xl font-extrabold text-violet-400">
                     ₹{cartTotal.toFixed(2)}
                   </span>
                 </div>

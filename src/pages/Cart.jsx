@@ -15,7 +15,7 @@ const Cart = () => {
         <div className="flex items-center mb-10">
           <Link
             to={"/"}
-            className="flex items-center text-gray-400 hover:text-orange-400 transition duration-150 font-semibold text-lg"
+            className="flex items-center text-gray-400 hover:text-violet-400 transition duration-150 font-semibold text-lg"
           >
             <ChevronLeft className="w-6 h-6 mr-1" />
             <span>Back to Store</span>
@@ -36,7 +36,7 @@ const Cart = () => {
           <div className="lg:col-span-1 p-8 bg-gray-900 rounded-2xl shadow-2xl border-1-4 sticky top-20 h-fit border border-gray-800">
             <h3 className="text-3xl font-bold text-white mb-5 border-b border-y-gray-700 pb-3 flex items-center space-x-2">
               <div className="flex justify-between">
-                <span className="w-6 h-6 text-orange-400">₹</span>
+                <span className="w-6 h-6 text-violet-400">₹</span>
                 <span>Order Total</span>
               </div>
             </h3>
@@ -55,7 +55,7 @@ const Cart = () => {
                 <span className="text-2xl font-extrabold text-white">
                   Estimated Total:
                 </span>
-                <span className="text-2xl font-extrabold text-orange-400">
+                <span className="text-2xl font-extrabold text-violet-400">
                   ₹{cartTotal.toFixed(2)}
                 </span>
               </div>
@@ -63,7 +63,7 @@ const Cart = () => {
 
             <Link
               to={"/checkout"}
-              className="w-full mt-8 py-4 bg-orange-600 text-white font-extrabold text-xl rounded-full shadow-lg shadow-orange-800/50 cursor-pointer hover:bg-orange-700 transition duration-300 flex items-center justify-center space-x-2 transform hover:ring-4 hover:ring-pink-600/50 uppercase tracking-wider"
+              className="w-full mt-8 py-4 bg-violet-600 text-white font-extrabold text-xl rounded-full shadow-lg shadow-violet-800/50 cursor-pointer hover:bg-violet-700 transition duration-300 flex items-center justify-center space-x-2 transform hover:ring-4 hover:ring-violet-600/50 uppercase tracking-wider"
             >
               <Zap className="w-6 h-6" />
               <span>Proceed Securely</span>
